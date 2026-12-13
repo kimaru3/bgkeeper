@@ -1,0 +1,48 @@
+#st_bg_keeper_settings .st-bgk-desc {
+  font-size: 0.9em;
+  line-height: 1.45;
+  opacity: 0.85;
+  margin-bottom: 10px;
+}
+
+#st_bg_keeper_settings .st-bgk-desc code {
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: var(--SmartThemeBlurTintColor, rgba(127, 127, 127, 0.18));
+}
+
+#st_bg_keeper_settings .checkbox_label {
+  margin-bottom: 6px;
+}
+
+#st_bg_keeper_settings .st-bgk-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  margin-bottom: 8px;
+}
+
+#st_bg_keeper_settings .st-bgk-actions .menu_button {
+  flex: 1 1 auto;
+  min-width: 130px;
+  text-align: center;
+}
+
+#st_bg_keeper_settings .st-bgk-status {
+  font-size: 0.85em;
+  line-height: 1.4;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--SmartThemeBorderColor, rgba(127, 127, 127, 0.3));
+  background: var(--SmartThemeBlurTintColor, rgba(0, 0, 0, 0.15));
+  word-break: break-word;
+}
+
+#st_bg_keeper_settings .st-bgk-status[data-state="ok"] {
+  border-color: rgba(63, 185, 80, 0.6);
+}
+
+#st_bg_keeper_settings .st-bgk-status[data-state="error"] {
+  border-color: rgba(248, 81, 73, 0.6);
+}

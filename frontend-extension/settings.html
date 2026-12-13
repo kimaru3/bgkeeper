@@ -1,0 +1,46 @@
+<div id="st_bg_keeper_settings" class="extension_settings">
+  <div class="inline-drawer">
+    <div class="inline-drawer-toggle inline-drawer-header">
+      <b>ST Background Keeper (后台生成保活)</b>
+      <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+    </div>
+    <div class="inline-drawer-content">
+      <div class="st-bgk-desc">
+        在手机切后台、切标签页或执行多轮 <code>functionCall</code> 工具调用时，由 Termux 后端无损缓冲 SSE 原始流并在回到前台时断点续传。
+      </div>
+
+      <label class="checkbox_label" for="st_bg_keeper_enabled">
+        <input id="st_bg_keeper_enabled" type="checkbox" />
+        <span>启用后台生成接管与断点续传</span>
+      </label>
+
+      <label class="checkbox_label" for="st_bg_keeper_weblock">
+        <input id="st_bg_keeper_weblock" type="checkbox" />
+        <span>生成期间启用 Web Locks 防冻结锁（空闲自动释放）</span>
+      </label>
+
+      <label class="checkbox_label" for="st_bg_keeper_audio">
+        <input id="st_bg_keeper_audio" type="checkbox" />
+        <span>生成期间启用静音音频 + MediaSession（防 Android Chrome 冻结工具调用线程）</span>
+      </label>
+
+      <label class="checkbox_label" for="st_bg_keeper_recovery">
+        <input id="st_bg_keeper_recovery" type="checkbox" />
+        <span>页面被重载后自动检测并提示恢复未完成回复</span>
+      </label>
+
+      <div class="st-bgk-actions">
+        <button id="st_bg_keeper_check_btn" type="button" class="menu_button">
+          检测后端插件状态
+        </button>
+        <button id="st_bg_keeper_clear_btn" type="button" class="menu_button">
+          清除本地续传缓存
+        </button>
+      </div>
+
+      <div id="st_bg_keeper_status_box" class="st-bgk-status" aria-live="polite">
+        状态：尚未检测后端插件
+      </div>
+    </div>
+  </div>
+</div>
