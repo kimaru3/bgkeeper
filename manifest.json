@@ -1,0 +1,11 @@
+{
+  "display_name": "ST Background Keeper (后台保活与断点续传)",
+  "loading_order": 5,
+  "requires": [],
+  "optional": [],
+  "js": "frontend-extension/index.js",
+  "css": "frontend-extension/style.css",
+  "author": "st-bg-keeper",
+  "version": "1.0.0",
+  "homePage": "https://github.com/st-bg-keeper/st-bg-keeper"
+}
